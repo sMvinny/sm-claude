@@ -15,7 +15,7 @@
   },
   &quot;servers&quot;: [
     {
-      &quot;url&quot;: &quot;https://sandbox-quickbooks.api.intuit.com&quot;
+      &quot;url&quot;: &quot;https://quickbooks.api.intuit.com&quot;
     }
   ],
   &quot;paths&quot;: {
@@ -201,7 +201,7 @@
     <schemaType>OpenApi3</schemaType>
     <schemaUploadFileExtension>json</schemaUploadFileExtension>
     <schemaUploadFileName>quickbooks_query</schemaUploadFileName>
-    <serviceBinding>{&quot;host&quot;:&quot;sandbox-quickbooks.api.intuit.com&quot;,&quot;basePath&quot;:&quot;&quot;,&quot;allowedSchemes&quot;:[&quot;HTTPS&quot;],&quot;requestMediaTypes&quot;:[],&quot;responseMediaTypes&quot;:[],&quot;compatibleMediaTypes&quot;:{},&quot;integrationFlags&quot;:null,&quot;extensions&quot;:{}}</serviceBinding>
+    <serviceBinding>{&quot;host&quot;:&quot;quickbooks.api.intuit.com&quot;,&quot;basePath&quot;:&quot;&quot;,&quot;allowedSchemes&quot;:[&quot;HTTPS&quot;],&quot;requestMediaTypes&quot;:[],&quot;responseMediaTypes&quot;:[],&quot;compatibleMediaTypes&quot;:{},&quot;integrationFlags&quot;:null,&quot;extensions&quot;:{}}</serviceBinding>
     <status>Complete</status>
     <systemVersion>9</systemVersion>
 </ExternalServiceRegistration>
