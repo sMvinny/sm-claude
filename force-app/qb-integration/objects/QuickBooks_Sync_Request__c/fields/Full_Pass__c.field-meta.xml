@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Full_Pass__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Check to run a full pass (pulls every record to flag ones deleted in QuickBooks; does not update existing records). Leave unchecked for a normal incremental sync.</description>
+    <externalId>false</externalId>
+    <label>Full Pass</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

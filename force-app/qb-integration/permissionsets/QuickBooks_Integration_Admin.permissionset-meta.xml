@@ -3,10 +3,24 @@
     <description>Access to QuickBooks integration objects and Account QB fields. Not assigned automatically.</description>
     <hasActivationRequired>false</hasActivationRequired>
     <label>QuickBooks Integration Admin</label>
+    <applicationVisibilities>
+        <application>QuickBooks</application>
+        <visible>true</visible>
+    </applicationVisibilities>
     <externalCredentialPrincipalAccesses>
         <enabled>true</enabled>
         <externalCredentialPrincipal>QuickBooks_Online_Sandbox-QuickBooks_Sandbox_Principal</externalCredentialPrincipal>
     </externalCredentialPrincipalAccesses>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>QuickBooks_Sync_Log__c.Sync_Mode__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>QuickBooks_Sync_Request__c.Full_Pass__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
         <field>QuickBooks_Invoice__c.Is_Voided__c</field>

@@ -41,7 +41,7 @@
             <label>Payment</label>
         </rules>
     </decisions>
-    <description>Runs the QuickBooks sync named on a new Sync Request. Uses the asynchronous path, which is allowed to call QuickBooks (scheduled flows are not). One request per sync keeps each sync in its own transaction.</description>
+    <description>Runs the QuickBooks sync named on a new Sync Request. Uses the asynchronous path, which is allowed to call QuickBooks (scheduled flows are not). One request per sync keeps each sync in its own transaction. Invoice and Payment syncs get the request's Full Pass flag (weekly deleted-record check).</description>
     <environments>Default</environments>
     <label>sMI QuickBooks Sync Request Run</label>
     <processMetadataValues>
@@ -79,6 +79,10 @@
         <locationX>176</locationX>
         <locationY>300</locationY>
         <flowName>sMI_QuickBooks_Invoice_Sync</flowName>
+        <inputAssignments>
+            <name>fullPass</name>
+            <value><elementReference>$Record.Full_Pass__c</elementReference></value>
+        </inputAssignments>
     </subflows>
     <subflows>
         <name>Run_Payment_Sync</name>
@@ -86,6 +90,10 @@
         <locationX>176</locationX>
         <locationY>300</locationY>
         <flowName>sMI_QuickBooks_Payment_Sync</flowName>
+        <inputAssignments>
+            <name>fullPass</name>
+            <value><elementReference>$Record.Full_Pass__c</elementReference></value>
+        </inputAssignments>
     </subflows>
     <triggerOrder>1000</triggerOrder>
 </Flow>

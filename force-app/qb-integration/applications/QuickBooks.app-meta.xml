@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#2CA01C</headerColor>
+        <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
+    </brand>
+    <description>QuickBooks integration: Accounts, customer mappings, invoices, payments, sync requests, sync logs and reports.</description>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>QuickBooks</label>
+    <navType>Standard</navType>
+    <tabs>standard-Account</tabs>
+    <tabs>QuickBooks_Customer_Mapping__c</tabs>
+    <tabs>QuickBooks_Invoice__c</tabs>
+    <tabs>QuickBooks_Payment__c</tabs>
+    <tabs>QuickBooks_Sync_Request__c</tabs>
+    <tabs>QuickBooks_Sync_Log__c</tabs>
+    <tabs>standard-report</tabs>
+    <uiType>Lightning</uiType>
+</CustomApplication>

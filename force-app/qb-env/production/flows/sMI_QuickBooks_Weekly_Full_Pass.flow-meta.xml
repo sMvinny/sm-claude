@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>68.0</apiVersion>
+    <description>Weekly (Sunday) full pass for Invoices and Payments. Normal nightly syncs are incremental and cannot see records deleted in QuickBooks, so this pulls everything once a week to flag them. Creates two Sync Requests with Full Pass on; sMI QuickBooks Sync Request Run does the callouts.</description>
+    <environments>Default</environments>
+    <label>sMI QuickBooks Weekly Full Pass</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value><stringValue>LightningFlowBuilder</stringValue></value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value><stringValue>AUTO_LAYOUT_CANVAS</stringValue></value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <name>Create_Invoice_Full_Pass</name>
+        <label>Create Invoice Full Pass Request</label>
+        <locationX>176</locationX>
+        <locationY>100</locationY>
+        <connector><targetReference>Create_Payment_Full_Pass</targetReference></connector>
+        <inputAssignments>
+            <field>Sync_Type__c</field>
+            <value><stringValue>Invoice</stringValue></value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Full_Pass__c</field>
+            <value><booleanValue>true</booleanValue></value>
+        </inputAssignments>
+        <object>QuickBooks_Sync_Request__c</object>
+    </recordCreates>
+    <recordCreates>
+        <name>Create_Payment_Full_Pass</name>
+        <label>Create Payment Full Pass Request</label>
+        <locationX>176</locationX>
+        <locationY>200</locationY>
+        <inputAssignments>
+            <field>Sync_Type__c</field>
+            <value><stringValue>Payment</stringValue></value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Full_Pass__c</field>
+            <value><booleanValue>true</booleanValue></value>
+        </inputAssignments>
+        <object>QuickBooks_Sync_Request__c</object>
+    </recordCreates>
+    <runInMode>SystemModeWithoutSharing</runInMode>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector><targetReference>Create_Invoice_Full_Pass</targetReference></connector>
+        <schedule>
+            <frequency>Weekly</frequency>
+            <startDate>2026-12-06</startDate>
+            <startTime>05:00:00.000Z</startTime>
+        </schedule>
+        <triggerType>Scheduled</triggerType>
+    </start>
+    <status>Draft</status>
+</Flow>
